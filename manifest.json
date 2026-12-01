@@ -1,0 +1,21 @@
+{
+ "note": "Published issues of the AI Price Index. Each snapshot is frozen once listed here (scripts/price-index.mjs --check and price-index.test.ts verify the sha256); an in-place correction is only made when the user asks for it and is recorded under corrections.",
+ "periods": [
+  {
+   "period": "2026-11",
+   "checkedOn": "2026-11-16",
+   "sha256": "63a94cb65bf7bcfa1ddec1c9fef2a2361c51ad99165a33dc80c2c61dd59960bd",
+   "corrections": [
+    {
+     "on": "2026-11-15",
+     "why": "11-15 user: compare only with the platforms PopNow benchmarks against (fal, Higgsfield API, Runway API, Replicate, Adobe Firefly Standard) and show only rows where PopNow is cheaper than every listed platform; prices re-read from current data, Adobe re-checked 2026-11-15"
+    },
+    {
+     "on": "2026-11-16",
+     "why": "11-16 user: add Sume to the index page (display-only column: shown with its list price and PopNow's saving against it, not used to choose rows or in the headline figures); Sume prices re-read 2026-11-16 from sume.com/sume-api/models pages"
+    }
+   ]
+  }
+ ],
+ "latest": "2026-11"
+}

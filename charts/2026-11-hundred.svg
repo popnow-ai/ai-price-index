@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="432" viewBox="0 0 720 432" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">What $100 buys: Seedance 2.0, 720p · audio on</title><desc id="d">Number of 5-second clips at each source's public price, November 2026</desc>
+<rect width="720" height="432" rx="18" fill="#FFF8EA"/>
+<text x="32" y="48" font-size="22" font-weight="800" fill="#352242">What $100 buys: Seedance 2.0, 720p · audio on</text>
+<text x="32" y="74" font-size="14" fill="#352242" fill-opacity=".72">Number of 5-second clips at each source's public price, November 2026</text>
+<text x="32" y="121" font-size="14" fill="#352242">PopNow</text>
+<rect x="196" y="104" width="300" height="24" rx="6" fill="#E65A2F" fill-opacity="1"/>
+<text x="506" y="121" font-size="14" font-weight="700" fill="#352242">141 clips <tspan font-weight="400" fill-opacity=".72">($0.70 each)</tspan></text>
+<text x="32" y="161" font-size="14" fill="#352242">Sume</text>
+<rect x="196" y="144" width="281" height="24" rx="6" fill="#352242" fill-opacity="0.82"/>
+<text x="487" y="161" font-size="14" font-weight="700" fill="#352242">132 clips <tspan font-weight="400" fill-opacity=".72">($0.76 each)</tspan></text>
+<text x="32" y="201" font-size="14" fill="#352242">Replicate</text>
+<rect x="196" y="184" width="236" height="24" rx="6" fill="#352242" fill-opacity="0.82"/>
+<text x="442" y="201" font-size="14" font-weight="700" fill="#352242">111 clips <tspan font-weight="400" fill-opacity=".72">($0.90 each)</tspan></text>
+<text x="32" y="241" font-size="14" fill="#352242">Higgsfield API</text>
+<rect x="196" y="224" width="140" height="24" rx="6" fill="#352242" fill-opacity="0.82"/>
+<text x="346" y="241" font-size="14" font-weight="700" fill="#352242">66 clips <tspan font-weight="400" fill-opacity=".72">($1.51 each)</tspan></text>
+<text x="32" y="281" font-size="14" fill="#352242">Runway API</text>
+<rect x="196" y="264" width="140" height="24" rx="6" fill="#352242" fill-opacity="0.82"/>
+<text x="346" y="281" font-size="14" font-weight="700" fill="#352242">66 clips <tspan font-weight="400" fill-opacity=".72">($1.50 each)</tspan></text>
+<text x="32" y="321" font-size="14" fill="#352242">fal</text>
+<rect x="196" y="304" width="138" height="24" rx="6" fill="#352242" fill-opacity="0.82"/>
+<text x="344" y="321" font-size="14" font-weight="700" fill="#352242">65 clips <tspan font-weight="400" fill-opacity=".72">($1.52 each)</tspan></text>
+<text x="32" y="361" font-size="14" fill="#352242">Adobe Firefly Standard</text>
+<rect x="196" y="344" width="94" height="24" rx="6" fill="#352242" fill-opacity="0.82"/>
+<text x="300" y="361" font-size="14" font-weight="700" fill="#352242">44 clips <tspan font-weight="400" fill-opacity=".72">($2.25 each)</tspan></text>
+<text x="32" y="410" font-size="12.5" fill="#352242" fill-opacity=".72">Source: PopNow AI Price Index (November 2026), popnow.ai/ai-price-index · CC BY 4.0</text>
+</svg>
