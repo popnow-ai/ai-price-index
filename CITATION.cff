@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "PopNow AI Price Index"
+message: "If you use this dataset or its charts in a report, paper, or analysis, please cite it using the metadata below."
+type: dataset
+version: "2026.12"
+date-released: "2026-12-27"
+authors:
+  - name: "PopNow AI, LLC"
+    website: "https://popnow.ai"
+    email: "support@popnow.ai"
+repository-code: "https://github.com/popnow-ai/ai-price-index"
+url: "https://popnow.ai/ai-price-index"
+license: CC-BY-4.0
+abstract: "Monthly public pay-as-you-go price comparison dataset for AI video and image generation models across major self-serve platforms, verified from public pricing pages."
+keywords:
+  - ai-pricing
+  - api-pricing
+  - benchmark
+  - dataset
+  - generative-ai
+  - text-to-image
+  - text-to-video
+  - popnow
